@@ -29,7 +29,7 @@
 * `screen_width` width of display in pixels used for the study
 * `screen_height` height of display in pixels used for the study
 * `tracker_type` tracker used to record gaze data
-* `screen_recording_start` if screen recording is enabled this represents the start time of the video (otherwise 0)
+* `screen_recording_start` if screen recording is enabled this represents the start time of the video as a UTC Unix style timestamp in milliseconds (otherwise 0)
 
 **`calibration` tag attributes:**
 * `timestamp` time when calibration was taken as a UTC Unix style timestamp in milliseconds
