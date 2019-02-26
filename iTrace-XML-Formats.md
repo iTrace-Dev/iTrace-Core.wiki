@@ -110,9 +110,12 @@
 
 **`response` tag attributes:**
 * `event_id` synchronizing id from core data
+  * Provided by Core
 * `plugin_time` timestamp for data being recorded by tracker as a UTC Unix style timestamp in milliseconds
 * `x` screen based x coordinate
+  * Provided by Core
 * `y` screen based y coordinate
+  * Provided by Core
 * `gaze_target` UI element or source code file under gaze
 * `gaze_target_type` type of source code file or UI element
 * `source_file_path` file path of open source code file under gaze
