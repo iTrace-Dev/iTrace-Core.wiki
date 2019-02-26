@@ -53,41 +53,59 @@
   * _Open Gaze API 2.0:_ `RV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 
 **`response` tag attributes:**
+** NOTE: All Screen X and Y positions are multiplied by the screen width and height respectively **
 * `event_id` unique id for the recorded gaze
 * `tracker_time` time information from tracker API
   * _Open Gaze API 2.0:_ `TIME_TICK` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.DeviceTimeStamp`
 * `x` screen based x coordinate
-  * _Open Gaze API 2.0:_ `BPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
+  * _Open Gaze API 2.0:_ `BPOGX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ Average of X data for valid eyes `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionOnDisplayArea.X` and `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionOnDisplayArea.X`
 * `y` screen based y coordinate
-  * _Open Gaze API 2.0:_ `BPOGY` attribute on the `REC` Tag multiplied by the screen height (from C#)
+  * _Open Gaze API 2.0:_ `BPOGY` attribute on the `REC` Tag
+  * _TOBI PRO API:_ Average of X data from valid eyes `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionOnDisplayArea.Y` and `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionOnDisplayArea.Y`
 * `left_x` screen based left eye x coordinate
-  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
+  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionOnDisplayArea.X`
 * `left_y` screen based left eye y coordinate
-  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag multiplied by the screen height (from C#)
+  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionOnDisplayArea.Y`
 * `left_pupil_diameter` left pupil diameter from tracker
   * _Open Gaze API 2.0:_ `LPD` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.Pupil.PupilDiameter`
 * `left_validation` left eye validation from tracker
   * _Open Gaze API 2.0:_ `LPOGV` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.Validity`
 * `right_x` screen based right eye x coordinate
-  * _Open Gaze API 2.0:_ `RPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
+  * _Open Gaze API 2.0:_ `RPOGX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionOnDisplayArea.X`
 * `right_y` screen based right eye y coordinate
-  * _Open Gaze API 2.0:_ `RPOGY` attribute on the `REC` Tag multiplied by the screen height (from C#)
+  * _Open Gaze API 2.0:_ `RPOGY` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionOnDisplayArea.Y`
 * `right_pupil_diameter` right pupil diameter from tracker
   * _Open Gaze API 2.0:_ `RPD` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.Pupil.PupilDiameter`
 * `right_validation` right eye validation from tracker
   * _Open Gaze API 2.0:_ `RPOGV` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.Validity`
 * `user_left_x` real world x position of left eye
   * _Open Gaze API 2.0:_ `LEYEX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionInUserCoordinates.X`
 * `user_left_y` real world y position of left eye
   * _Open Gaze API 2.0:_ `LEYEY` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionInUserCoordinates.Y`
 * `user_left_z` real world z position of left eye
   * _Open Gaze API 2.0:_ `LEYEZ` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.LeftEye.GazePoint.PositionInUserCoordinates.Z`
 * `user_right_x` real world x position of right eye
   * _Open Gaze API 2.0:_ `REYEX` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionInUserCoordinates.X`
 * `user_right_y` real world y position of right eye
   * _Open Gaze API 2.0:_ `REYEY` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionInUserCoordinates.Y`
 * `user_right_z` real world z position of right eye
   * _Open Gaze API 2.0:_ `REYEZ` attribute on the `REC` Tag
+  * _TOBI PRO API:_ `Tobii.Research.GazeDataEventArgs.RightEye.GazePoint.PositionInUserCoordinates.Z`
 
 ## iTrace Plugin Format ##
 ```xml
