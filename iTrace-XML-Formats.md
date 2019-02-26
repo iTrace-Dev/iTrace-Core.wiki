@@ -1,7 +1,7 @@
 ## iTrace Core XML Format ##
 ```xml
 <itrace_core session_id="" session_date_time="[timestamp_milli]" study_name="" researcher="" participant_id="">
-    <environment screen_width="" screen_height="" tracker_type="" />
+    <environment screen_width="" screen_height="" tracker_type="" screen_recording_start="[timestamp_milli]"/>
     <calibration timestamp="[timestamp_milli]">
         <calibration_point x="" y="">
             <sample left_x="" left_y="" left_validity="" right_x="" right_y="" right_validity="" />
@@ -27,6 +27,7 @@ environment tag attributes:
 * `screen_width` width of display in pixels used for the study
 * `screen_height` height of display in pixels used for the study
 * `tracker_type` tracker used to record gaze data
+* `screen_recording_start` if screen recording is enabled this represents the start time of the video (otherwise 0)
 
 calibration tag attributes:
 * `timestamp` time when calibration was taken as a UTC Unix style timestamp in milliseconds
