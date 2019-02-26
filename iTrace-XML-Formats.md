@@ -34,23 +34,31 @@
 
 **`calibration_point` tag attributes:**
 * `x` x position of point used for calibration
-  * _Open Gaze API 2.0:_ `CALX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `CALX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+  * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].PositionOnDisplayArea.X` (# is 0 for the first calibration point and increases until total number of calibration points - 1 is reached)
 * `y` y position of point used for calibration
-  * _Open Gaze API 2.0:_ `CALY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `CALY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+  * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].PositionOnDisplayArea.Y` (# is 0 for the first calibration point and increases until total number of calibration points - 1 is reached)
 
 **`sample` tag attributes:**
 * `left_x` x coordinate for left eye calibration sample
-  * _Open Gaze API 2.0:_ `LX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `LX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+ * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].LeftEye.PositionOnDisplayArea.X` (# and #2 represent indices into the points and samples taken at each point respectively)
 * `left_y` y coordinate for left eye calibration sample
-  * _Open Gaze API 2.0:_ `LY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `LY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+ * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].LeftEye.PositionOnDisplayArea.Y` (# and #2 represent indices into the points and samples taken at each point respectively)
 * `left_validity` left eye validity for calibration sample 
-  *_ Open Gaze API 2.0:_ `LV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  *_ Open Gaze API 2.0:_ `LV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+ * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].LeftEye.Validity` (# and #2 represent indices into the points and samples taken at each point respectively)
 * `right_x` x coordinate for right eye calibration sample
-  * _Open Gaze API 2.0:_ `RX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `RX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+ * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].RightEye.PositionOnDisplayArea.X` (# and #2 represent indices into the points and samples taken at each point respectively)
 * `right_y` y coordinate for right eye calibration sample
-  * _Open Gaze API 2.0:_ `RY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `RY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+`Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].RightEye.PositionOnDisplayArea.Y` (# and #2 represent indices into the points and samples taken at each point respectively)
 * `right_validity` right eye validity for calibration sample 
-  * _Open Gaze API 2.0:_ `RV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
+  * _Open Gaze API 2.0:_ `RV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and increases until the total number of calibration points is reached)
+ * _TOBII PRO API:_ `Tobii.Research.CalibrationResult.CalibrationPoints[#].CalibrationSamples[#2].RightEye.Validity` (# and #2 represent indices into the points and samples taken at each point respectively)
 
 **`response` tag attributes:**
 ** NOTE: All Screen X and Y positions are multiplied by the screen width and height respectively **
