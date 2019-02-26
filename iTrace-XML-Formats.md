@@ -16,7 +16,7 @@
 </itrace_core>
 ```
 
-**NOTE: All Screen X and Y positions for gazes and calibrations are multiplied by the screen width and height respectively. Only real world user coordinates for X, Y, and Z are not modified**
+**NOTE: All screen based X and Y coordinates for gazes and calibrations are multiplied by the screen width and height respectively. Only real world user coordinates for X, Y, and Z are not modified**
 
 **`itrace_core` tag attributes:**
 * `session_id` unique identifier for a recording session
