@@ -16,53 +16,78 @@
 </itrace_core>
 ```
 
-itrace_core tag attributes:
+**`itrace_core` tag attributes:**
 * `session_id` unique identifier for a recording session
 * `session_date_time` start of session recorded as a UTC Unix style timestamp in milliseconds
 * `study_name` name of the study associated with the recorded data (user provided)
 * `researcher` name of the researcher administering the study (user provided)
 * `participant_id` anonymous id associated with the participant (user provided)
 
-environment tag attributes:
+**`environment` tag attributes:**
 * `screen_width` width of display in pixels used for the study
 * `screen_height` height of display in pixels used for the study
 * `tracker_type` tracker used to record gaze data
 * `screen_recording_start` if screen recording is enabled this represents the start time of the video (otherwise 0)
 
-calibration tag attributes:
+**`calibration` tag attributes:**
 * `timestamp` time when calibration was taken as a UTC Unix style timestamp in milliseconds
 
-calibration_point tag attributes:
+**`calibration_point` tag attributes:**
 * `x` x position of point used for calibration
+  * _Open Gaze API 2.0:_ `CALX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `y` y position of point used for calibration
+  * _Open Gaze API 2.0:_ `CALY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 
-sample tag attributes:
+**`sample` tag attributes:**
 * `left_x` x coordinate for left eye calibration sample
+  * _Open Gaze API 2.0:_ `LX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `left_y` y coordinate for left eye calibration sample
+  * _Open Gaze API 2.0:_ `LY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `left_validity` left eye validity for calibration sample 
+  *_ Open Gaze API 2.0:_ `LV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `right_x` x coordinate for right eye calibration sample
+  * _Open Gaze API 2.0:_ `RX#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `right_y` y coordinate for right eye calibration sample
+  * _Open Gaze API 2.0:_ `RY#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 * `right_validity` right eye validity for calibration sample 
+  * _Open Gaze API 2.0:_ `RV#` attribute on the `CAL` Tag (# is 1 for the first calibration point and continues monotonically until the total number of calibration points is reached)
 
-response tag attributes:
+**`response` tag attributes:**
 * `event_id` unique id for the recorded gaze
 * `tracker_time` time information from tracker API
+  * _Open Gaze API 2.0:_ `TIME_TICK` attribute on the `REC` Tag
 * `x` screen based x coordinate
+  * _Open Gaze API 2.0:_ `BPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
 * `y` screen based y coordinate
-* `left_x` raw left eye x from tracker
-* `left_y` raw left eye y from tracker
+  * _Open Gaze API 2.0:_ `BPOGY` attribute on the `REC` Tag multiplied by the screen height (from C#)
+* `left_x` screen based left eye x coordinate
+  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
+* `left_y` screen based left eye y coordinate
+  * _Open Gaze API 2.0:_ `LPOGX` attribute on the `REC` Tag multiplied by the screen height (from C#)
 * `left_pupil_diameter` left pupil diameter from tracker
+  * _Open Gaze API 2.0:_ `LPD` attribute on the `REC` Tag
 * `left_validation` left eye validation from tracker
-* `right_x` raw right eye x from tracker
-* `right_y` raw right eye y from tracker
+  * _Open Gaze API 2.0:_ `LPOGV` attribute on the `REC` Tag
+* `right_x` screen based right eye x coordinate
+  * _Open Gaze API 2.0:_ `RPOGX` attribute on the `REC` Tag multiplied by the screen width (from C#)
+* `right_y` screen based right eye y coordinate
+  * _Open Gaze API 2.0:_ `RPOGY` attribute on the `REC` Tag multiplied by the screen height (from C#)
 * `right_pupil_diameter` right pupil diameter from tracker
+  * _Open Gaze API 2.0:_ `RPD` attribute on the `REC` Tag
 * `right_validation` right eye validation from tracker
+  * _Open Gaze API 2.0:_ `RPOGV` attribute on the `REC` Tag
 * `user_left_x` real world x position of left eye
+  * _Open Gaze API 2.0:_ `LEYEX` attribute on the `REC` Tag
 * `user_left_y` real world y position of left eye
+  * _Open Gaze API 2.0:_ `LEYEY` attribute on the `REC` Tag
 * `user_left_z` real world z position of left eye
+  * _Open Gaze API 2.0:_ `LEYEZ` attribute on the `REC` Tag
 * `user_right_x` real world x position of right eye
+  * _Open Gaze API 2.0:_ `REYEX` attribute on the `REC` Tag
 * `user_right_y` real world y position of right eye
+  * _Open Gaze API 2.0:_ `REYEY` attribute on the `REC` Tag
 * `user_right_z` real world z position of right eye
+  * _Open Gaze API 2.0:_ `REYEZ` attribute on the `REC` Tag
 
 ## iTrace Plugin Format ##
 ```xml
@@ -75,15 +100,15 @@ response tag attributes:
 </plugin>
 ```
 
-itrace_plugin tag attributes:
+**`itrace_plugin` tag attributes:**
 * `session_id` unique identifier for a recording session
 
-environment tag attributes:
+**`environment` tag attributes:**
 * `screen_width` width of display in pixels used for the study
 * `screen_height` height of display in pixels used for the study
 * `plugin_type` plugin used to record gaze data
 
-response tag attributes:
+**`response` tag attributes:**
 * `event_id` synchronizing id from core data
 * `plugin_time` timestamp for data being recorded by tracker as a UTC Unix style timestamp in milliseconds
 * `x` screen based x coordinate
