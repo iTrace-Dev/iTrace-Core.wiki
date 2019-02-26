@@ -10,7 +10,7 @@
         ...
     </calibration>
     <gazes>
-        <response event_id="" tracker_time="" x="" y="" left_x="" left_y="" left_pupil_diameter="" left_validation="" right_x="" right_y="" right_pupil_diameter="" right_validation="" />
+        <response event_id="" tracker_time="" x="" y="" left_x="" left_y="" left_pupil_diameter="" left_validation="" right_x="" right_y="" right_pupil_diameter="" right_validation="" user_left_x="" user_left_y="" user_left_z="" user_right_x="" user_right_y="" user_right_z="" />
         ...
     </gazes>
 </itrace_core>
@@ -56,6 +56,12 @@ response tag attributes:
 * `right_y` raw right eye y from tracker
 * `right_pupil_diameter` right pupil diameter from tracker
 * `right_validation` right eye validation from tracker
+* `user_left_x` real world x position of left eye
+* `user_left_y` real world y position of left eye
+* `user_left_z` real world z position of left eye
+* `user_right_x` real world x position of right eye
+* `user_right_y` real world y position of right eye
+* `user_right_z` real world z position of right eye
 
 ## iTrace Plugin Format ##
 ```xml
