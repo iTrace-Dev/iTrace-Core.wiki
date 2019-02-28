@@ -1,7 +1,7 @@
 ## iTrace Core XML Format ##
 ```xml
 <itrace_core session_id="" session_date_time="[timestamp_milli]" study_name="" researcher="" participant_id="">
-    <environment screen_width="" screen_height="" tracker_type="" screen_recording_start="[timestamp_milli]"/>
+    <environment screen_width="" screen_height="" tracker_type="" tracker_serial_number="" screen_recording_start="[timestamp_milli]"/>
     <calibration timestamp="[timestamp_milli]">
         <calibration_point x="" y="">
             <sample left_x="" left_y="" left_validity="" right_x="" right_y="" right_validity="" />
@@ -29,6 +29,11 @@
 * `screen_width` width of display in pixels used for the study
 * `screen_height` height of display in pixels used for the study
 * `tracker_type` tracker used to record gaze data
+    * _Open Gaze 2.0:_ `VALUE` attribute on the `ACK` response tag from a `<GET ID="PRODUCT_ID" />` request
+    * _TOBII PRO:_ `Tobii.Research.IEyeTracker.DeviceName`
+* `tracker_serial_number` tracker serial number (unique ID)
+    * _Open Gaze 2.0:_ `VALUE` attribute on the `ACK` response tag from a `<GET ID="SERIAL_ID" />` request
+    * _TOBII PRO:_ `Tobii.Research.IEyeTracker.SerialNumber`
 * `screen_recording_start` if screen recording is enabled this represents the start time of the video as a UTC Unix style timestamp in milliseconds (otherwise 0)
 
 **`calibration` tag attributes:**
