@@ -10,7 +10,7 @@
         ...
     </calibration>
     <gazes>
-        <response event_id="" tracker_time="" x="" y="" left_x="" left_y="" left_pupil_diameter="" left_validation="" right_x="" right_y="" right_pupil_diameter="" right_validation="" user_left_x="" user_left_y="" user_left_z="" user_right_x="" user_right_y="" user_right_z="" />
+        <response event_id="" core_time="" tracker_time="" x="" y="" left_x="" left_y="" left_pupil_diameter="" left_validation="" right_x="" right_y="" right_pupil_diameter="" right_validation="" user_left_x="" user_left_y="" user_left_z="" user_right_x="" user_right_y="" user_right_z="" />
         ...
     </gazes>
 </itrace_core>
@@ -77,6 +77,7 @@
 
 **`response` tag attributes:**
 * `event_id` unique id for the recorded gaze
+* `core_time` timestamp when core recorded data in system time
 * `tracker_time` time information from tracker API
   * **API USED:**
     * _Open Gaze 2.0:_ `TIME_TICK` attribute on the `REC` Tag
