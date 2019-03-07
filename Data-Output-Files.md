@@ -5,4 +5,4 @@ An example output file would look something like this: `itrace_core-155199418271
 
 Specifics regarding the contents of the XML output files can be found below:
 * [[iTrace Core XML Format|iTrace Core XML Format]]
-* [[iTrace Plugin XML Format|iTrace Plugin XML Format]]
+* [[iTrace Plugin XML Format|iTrace IDE Plugin XML Format]]
