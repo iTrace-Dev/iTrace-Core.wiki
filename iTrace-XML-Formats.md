@@ -1,6 +1,6 @@
 ## iTrace Core XML Format ##
 ```xml
-<itrace_core session_id="" session_date_time="[timestamp_milli]" study_name="" researcher="" participant_id="">
+<itrace_core session_id="" session_date_time="[timestamp_milli]" task_name="" researcher="" participant_id="">
     <environment screen_width="" screen_height="" tracker_type="" tracker_serial_number="" screen_recording_start="[timestamp_milli]"/>
     <calibration timestamp="[timestamp_milli]">
         <calibration_point x="" y="">
@@ -21,7 +21,7 @@
 **`itrace_core` tag attributes:**
 * `session_id` unique identifier for a recording session
 * `session_date_time` start of session recorded as a UTC Unix style timestamp in milliseconds
-* `study_name` name of the study associated with the recorded data (user provided)
+* `task_name` name of the task associated with the recorded data (user provided)
 * `researcher` name of the researcher administering the study (user provided)
 * `participant_id` anonymous id associated with the participant (user provided)
 
