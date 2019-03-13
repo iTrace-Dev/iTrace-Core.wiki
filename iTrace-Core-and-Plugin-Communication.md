@@ -1,12 +1,16 @@
 iTrace Core and the plugins communicate via simple string messages.
+For each message the first portion of the string indicates the type of message. All subsequent information is found in comma separated fields with each message terminated by a newline.
 
 iTrace Core notifies plugins of the start of a recording session using a message in the format:
 
-`session_start,[session_id],[output_root_directory]\n`
+`session_start,[session_id],[session_timestamp],[output_root_directory]\n`
+
+Fields:
+* session_id = matches the session id
 
 Once a session begins, subsequent gaze data is transmitted to the plugins in the format:
 
-`gaze,[EventTime],[X Screen Coordinate],[Y Screen Coordinate]\n`
+`gaze,[event_id],[x],[y]\n`
 
 When a recording session has ended, the plugins will receive the following message:
 
