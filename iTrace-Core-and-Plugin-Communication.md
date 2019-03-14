@@ -12,6 +12,8 @@ Once a session begins, subsequent gaze data is transmitted to the plugins in the
 
 `gaze,[event_id],[x],[y]\n`
 
+It is important to note that the core should NEVER send invalid data to the plugins. Presently, iTrace-Core only supports recording from a single display or a monitor configured to be the primary display in a multiple monitor setup. This means negative X and Y data is currently not possible.
+
 When a recording session has ended, the plugins will receive the following message:
 
 `session_end\n`
