@@ -1,0 +1,3 @@
+To create an install folder using visual studio, first, ensure that you have saved and committed any changes that you want to keep, then right-click on itrace_core in the sidebar, select publish, and follow the steps to generate a folder with everything needed to install iTrace Core. 
+
+**Please note that this process modifies the itrace_core.csproj file in a way that should not be committed to git, as it will break other builds, you should not commit the changes made by the publishing process**
