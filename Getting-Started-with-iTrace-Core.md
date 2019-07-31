@@ -29,5 +29,5 @@ When a tracking session is complete. Simply click `Stop Tracking` on the Core an
 
 ## Other Features
 * If you would like to record the screen the user is using (set to Primary Display in Windows), you can check the `Enable Screen Recording` box before clicking `Start Tracking`.
-* If you would like to have a window showing a real-time status of the users eyes for monitoring by the researcher you can click `Show Eye Status` before clicking `Start Tracking`.
+* A window showing a real-time status of the users eyes for monitoring can be displayed by clicking `Show Eye Status` before clicking `Start Tracking`.
 * The Core also supports displaying a real-time on screen reticle (usually for testing or demonstration purposes) which can be enabled by clicking `Show Reticle` before clicking `Start Tracking`.
