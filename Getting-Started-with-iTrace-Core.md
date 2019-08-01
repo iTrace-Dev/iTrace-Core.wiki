@@ -6,8 +6,8 @@
 1) Start tracking with iTrace Core
 1) When the session is complete stop tracking with iTrace Core and disconnect the plugin
 
-## Prerecording Configuration
-Before you begin using iTrace, you will need to ensure that the display the participant will be using is set as the **Primary Display** in Windows.
+## Windows Display Configuration
+Before you begin using iTrace Core, you will need to ensure that the display the participant will be using is set as the **Primary Display** in Windows.
 
 ## Selecting a Tracker
 If you are using a supported Tobii tracker, iTrace Core will automatically detect the tracker if it is connected to your computer when the application is started. GazePoint Trackers must have the tracker connected to the PC and have the GazePoint Control Application running. If you have not yet connected a tracker before starting iTrace Core, you can setup your tracker and the click the `refresh` button to re-scan for trackers. When you have found your tracker, simply select it from the dropdown list.
