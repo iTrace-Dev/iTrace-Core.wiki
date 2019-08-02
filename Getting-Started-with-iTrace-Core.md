@@ -32,6 +32,6 @@ When a tracking session is complete. Simply click `Stop Tracking` on the Core to
 When all recording sessions are complete, ensure that iTrace Core is stopped and then disconnect the plugin. **This step is VERY important** as closing a tracking application without first disconnecting the plugin will produce incomplete data output from the plugin.
 
 ## Other Features
-* If you would like to record the screen the user is using (set to Primary Display in Windows), you can check the `Enable Screen Recording` box before clicking `Start Tracking`.
-* A window showing a real-time status of the users eyes for monitoring can be displayed by clicking `Show Eye Status` before clicking `Start Tracking`.
+* If you would like to record the screen the participant is using, you can check the `Enable Screen Recording` box before clicking `Start Tracking`. Just like with tracking, the screen recorder only captures for the display set to `Primary Display` in Windows.
+* A window for monitoring the real-time status of the users eyes can be displayed by clicking `Show Eye Status` before clicking `Start Tracking`.
 * The Core also supports displaying a real-time on screen reticle (usually for testing or demonstration purposes) which can be enabled by clicking `Show Reticle` before clicking `Start Tracking`.
