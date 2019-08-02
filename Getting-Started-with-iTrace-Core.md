@@ -22,6 +22,13 @@ By default, the Core will start a socket and web socket server for plugin commun
 ## Calibrate a Tracker
 Before starting a recording session, you should calibrate your selected tracker (the mouse tracker does not require any calibration). Simply click `Calibrate` to start calibration for your chosen tracker.
 
+### Tracker Calibration Details
+#### Tobii
+For Tobii trackers a calibration screen provided by iTrace Core will appear providing a randomized nine point calibration. When calibration is complete, the results are shown and pressing any key or clicking the mouse will close the window. iTrace Core does not provide any additional calibration settings.
+
+#### Gazepoint
+Gazepoint trackers provide their own calibration via the GazePoint Control Application which needs to be running to communicate with iTrace Core. The default calibration is a 5 point non-randomized calibration. When calibration finishes the results will be displayed as well as additional calibration options. These options are displayed at the on the results screen and are activated using the keyboard. One option allows for the number of calibration points to be changed to use 9 points (also non-randomized). Additional options are described in the `Gazepoint Control.pdf` installed alongside the GazePoint Control Application on your workstation. Changes to these settings will be persistent for future calibration using the GazePoint Control Application and iTrace Core.
+
 ## Start Tracking with the Core
 When you are ready to collect eye tracking data from a participant, click `Start Tracking` to start reading data from the eye tracker and transmitting data to the plugin.
 
