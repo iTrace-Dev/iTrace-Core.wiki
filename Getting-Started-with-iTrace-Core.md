@@ -4,7 +4,8 @@
 1) Connect a plugin
 1) Calibrate the selected tracker
 1) Start tracking with iTrace Core
-1) When the session is complete stop tracking with iTrace Core and disconnect the plugin
+1) When the tracking session is complete stop tracking with iTrace Core
+1) Finish data collection (no additional tracking sessions needed) by disconnecting the plugin
 
 ## Windows Display Configuration
 Before you begin using iTrace Core, you will need to ensure that the display the participant will be using is set as the **Primary Display** in Windows.
@@ -22,10 +23,13 @@ By default, the Core will start a socket and web socket server for plugin commun
 Before starting a recording session, you should calibrate your selected tracker (the mouse tracker does not require any calibration). Simply click `Calibrate` to start calibration for your chosen tracker.
 
 ## Start Tracking with the Core
-When you are ready to collect eye tracking data from a participant, click `Start Tracking` to start reading data from the eye tracker.
+When you are ready to collect eye tracking data from a participant, click `Start Tracking` to start reading data from the eye tracker and transmitting data to the plugin.
 
 ## Ending a Tracking Session
-When a tracking session is complete. Simply click `Stop Tracking` on the Core and then disconnect the plugin.
+When a tracking session is complete. Simply click `Stop Tracking` on the Core to stop the tracker and end the tracking session. Data transmission to the plugin will also cease, but the plugin will remain connected to allow for starting a new tracking session.
+
+## Finishing Data Collection
+When all recording sessions are complete, ensure that iTrace Core is stopped and then disconnect the plugin. **This step is VERY important** as closing a tracking application without first disconnecting the plugin will produce incomplete data output from the plugin.
 
 ## Other Features
 * If you would like to record the screen the user is using (set to Primary Display in Windows), you can check the `Enable Screen Recording` box before clicking `Start Tracking`.
