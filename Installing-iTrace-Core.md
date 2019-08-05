@@ -4,6 +4,9 @@
   * Tobii Pro Driver
   * GazePoint Control Application
 
+## System Requirements
+System requirements for using iTrace Core are the same as the requirements for the eye tracker you intend to use. Please refer to your tracker vendor's documentation for exact specifications.
+
 ## Installing iTrace Core
 1) Download the iTrace-Core-Installer.exe from iTrace.org
 1) Double click iTrace-Core-Installer.exe to begin the install
