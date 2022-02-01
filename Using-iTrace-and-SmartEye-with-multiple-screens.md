@@ -13,4 +13,4 @@ When configuring a multi-screen world model for the first time, it may be easies
 
 On Windows, you may also use the Identify option in Display Settings to see the number of each screen.
 
-Once a multi screen setup is established, in the even that display numbering changes, it is *preferable* to change the display settings instead of editing the world model file. This may prevent confusion in downstream processing, as only one world model will correspond to a given setup.
+Once a multi screen setup is established, in the event that Windows' display numbering changes, it is *preferable* to change the display settings instead of editing the world model file. This may prevent confusion in downstream processing, as only one world model will correspond to a given setup.
