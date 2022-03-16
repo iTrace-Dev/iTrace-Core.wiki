@@ -1,4 +1,4 @@
-# **Steps of DejaVu Usage**
+## **Steps of DejaVu Usage**
 1. Open iTrace Core.
 2. In the _**Session Setup**_ tab, enter your session details then click _**Apply**_.
 3. Toggle the _**iTrace Tracking**_ tab and choose your tracker from the _**Trackers:**_ dropdown.
