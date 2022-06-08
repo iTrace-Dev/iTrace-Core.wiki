@@ -8,7 +8,7 @@ iTrace does not support all world model objects. Only intersections with Screen 
 
 See Chapter 7 of the SmartEye Manual for a full description of world model objects.
 
-Perform a Gaze Calibration in SmartEye. This must be done every time SmartEye is launched. This calibration information as well as the world model will be sent to iTrace at the moment SmartEye is selected as the desired tracker. To avoid using incorrect calibration data, iTrace should only be started after gaze calibration is performed.
+Perform a Gaze Calibration in SmartEye. This must be done every time SmartEye is launched. This calibration information as well as the world model will be sent to iTrace at the moment Start Tracking is clicked in the iTrace interface. To avoid using incorrect calibration data, iTrace should only be started after gaze calibration is performed.
 
 Launch iTrace. SmartEye will appear in the tracker selection drop down menu along with the software version (f.e. "SmartEye Pro 9.1"). If iTrace was not able to connect to SmartEye, a message will be printed in the console indicating the reason. Clicking the Start/Stop Tracking button in iTrace will send the corresponding command to SmartEye.
 
