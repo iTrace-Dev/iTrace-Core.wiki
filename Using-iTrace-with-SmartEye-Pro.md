@@ -4,7 +4,7 @@ Ensure iTrace and SmartEye will be running on the same computer, or are connecte
 
 Start the SmartEye software and ensure a SmartEye world model (.sew file) is loaded. SmartEye will remember this selection, so it only needs to be done when selecting a model for the first time, or when changing to a different model.
 
-iTrace does not support all world model objects. Only intersections with Screen objects will be registered, and Screens may not be nested within a LocalCS. The world model must contain a screen with a resolution defined in pixels. Using a resolution of (1,1) to produce a normalized output is not allowed.
+iTrace does not support all world model objects. Only intersections with Screen objects will be registered, and Screens may not be nested within a LocalCS. The world model must contain a screen with a resolution defined in pixels. Using a resolution of (1,1) to produce a normalized output is not allowed, because iTrace processes gaze positions as an integer number of pixels.
 
 See Chapter 7 of the SmartEye Manual for a full description of world model objects.
 
